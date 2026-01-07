@@ -1,0 +1,1 @@
+export SKIP_CYTHON=false required to build dependencies of aranet4 on pi
